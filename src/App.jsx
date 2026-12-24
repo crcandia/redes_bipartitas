@@ -628,7 +628,7 @@ export default function App(){
         </p>
         <p className="editorial-meta">
           Recurso desarrollado por{" "}
-          <a href="https://www.crcandia.com/" target="_blank" rel="noopener noreferrer">Cristian Candia</a>
+          <a href="https://crcandia.com/" target="_blank" rel="noopener noreferrer">Cristian Candia</a>
           {" "}en{" "}
           <a href="https://criss-lab.com/" target="_blank" rel="noopener noreferrer">CRiSS Lab</a>.
         </p>
@@ -866,7 +866,7 @@ export default function App(){
         <span>Redes y Sistemas Complejos · Redes Bipartitas · by</span>
         <a
           className="site-footer-link"
-          href="https://www.crcandia.com/"
+          href="https://crcandia.com/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Abrir el sitio de Cristian Candia en una nueva pestaña"
